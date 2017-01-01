@@ -1,0 +1,1 @@
+[How to install phpMyAdmin](http://tecadmin.net/install-phpmyadmin-in-ubuntu/#)
